@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap");
+/* Base Styles */
 * {
   margin: 0;
   padding: 0;
@@ -6,41 +6,404 @@
 }
 
 body {
-  font-family: "Poppins", sans-serif;
+  font-family: 'Poppins', sans-serif;
 }
 
 h1 {
   font-size: 2.5rem;
   font-weight: 700;
-}
-
-h2 {
-  font-size: 1.8rem;
-  font-weight: 600;
-}
-
-h3 {
-  font-size: 1.4rem;
-  font-weight: 800;
-}
-
-h4 {
-  font-size: 1.1rem;
-  font-weight: 600;
-}
-
-h5 {
-  font-size: 1rem;
-  font-weight: 400;
   color: #1d1d1d;
 }
 
-h6 {
-  color: #d8d8d8;
+span {
+  color: #fb774b;
+}
+
+h5 {
+  font-weight: 500;
+  color: #1d1d1d;
+}
+
+p {
+  color: #929292;
+}
+
+/* Custom Styles */
+
+.navbar {
+  font-size: 16px;
+  top: 0;
+  left: 0;
+  background-color: #fff;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-light .navbar-nav .nav-link {
+  padding: 0 20px;
+  color: black;
+  transition: 0.3s ease;
+}
+
+.navbar-light .navbar-nav .nav-link:hover,
+.navbar i:hover,
+.navbar-light .navbar-nav .nav-link.active {
+  color: #fb774b;
+}
+
+.navbar i {
+  font-size: 1.2rem;
+  padding: 0 7px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+.navbar-brand {
+  font-weight: 700;
+  font-size: 24px;
+  display: flex;
+  align-items: center;
+  color: #1d1d1d;
+}
+
+.logo-circle {
+  width: 40px;
+  height: 40px;
+  background-color: #1d1d1d;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 10px;
+}
+
+.logo-circle i {
+  color: #fff;
+  font-size: 18px;
+  padding: 0;
+}
+
+#home {
+  background-image: url("img/back.jpg");
+  width: 100%;
+  height: 100vh;
+  background-size: cover;
+  background-position: top 70px center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+#home span {
+  color: #fb774b;
+}
+
+#home h5 {
+  color: #fb774b;
+}
+
+#home h1 {
+  font-size: 4rem;
+  line-height: 1.1;
+  margin: 10px 0;
+}
+
+#home p {
+  font-size: 1rem;
+  margin: 10px 0 25px 0;
+}
+
+#home .btn {
+  background-color: #1d1d1d;
+  color: #fff;
+  padding: 13px 30px;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  font-weight: 700;
+  border-radius: 0;
+  transition: 0.3s ease;
+}
+
+#home .btn:hover {
+  background-color: #fb774b;
+}
+
+/* Brand Section Styles */
+
+#brand .container {
+  padding: 80px 0;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+#brand img {
+  width: 100%;
+  height: auto;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+/* New Section Styles */
+
+#new .one {
+  position: relative;
+  width: 100%;
+}
+
+#new .one img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+#new .one .details {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding-left: 30px;
+  background-color: rgba(0, 0, 0, 0.1);
+  transition: 0.3s ease;
+}
+
+#new .one:hover .details {
+  background-color: rgba(251, 119, 75, 0.7);
+}
+
+#new .one .details h2 {
+  color: #fff;
+  font-weight: 700;
+  font-size: 30px;
+}
+
+#new .one .details button {
+  display: inline-block;
+  font-size: 14px;
+  font-weight: 500;
+  text-transform: uppercase;
+  color: #fff;
+  background: none;
+  border: none;
+  border-bottom: 2px solid #fff;
+  padding: 0;
+  margin-top: 10px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+#new .one .details button:hover {
+  color: #1d1d1d;
+  border-bottom-color: #1d1d1d;
+}
+
+#featured {
+  background: linear-gradient(to bottom, #ffffff 0%, #f8f9fa 100%);
+}
+
+.star {
+  padding: 10px 0;
+}
+
+.star i {
+  font-size: 0.8rem;
+  color: goldenrod;
+}
+
+.product {
+  cursor: pointer;
+  margin-bottom: 2rem;
+  width: 100%;
+}
+
+.product img {
+  border-radius: 4px;
+  transition: 0.3s ease;
+}
+
+.product:hover img {
+  opacity: 0.7;
+}
+
+.product .buy-btn {
+  background-color: #fb774b;
+  transform: translateY(20px);
+  opacity: 0;
+  transition: 0.3s ease;
+}
+
+.product:hover .buy-btn {
+  transform: translateY(0);
+  opacity: 1;
 }
 
 hr {
   width: 30px;
   height: 2px;
   background-color: #fb774b;
+}
+
+.buy-btn {
+  background-color: #fb774b;
+  color: #fff;
+  padding: 10px 20px;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  font-weight: 700;
+  border-radius: 0;
+  border: none;
+  cursor: pointer;
+  width: 100%;
+}
+
+/* Banner Section Styles */
+
+#banner {
+  background: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), url("img/banner/2.jpg") no-repeat center center / cover;
+  background-attachment: fixed;
+  width: 100%;
+  height: 60vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  color: #fff;
+  padding-left: 5%;
+}
+
+#banner h4 {
+  color: #fff;
+  font-weight: 500;
+}
+
+#banner h1 {
+  color: #fff;
+  font-weight: 700;
+  margin: 10px 0;
+}
+
+#banner button {
+  background-color: #fb774b;
+  color: #fff;
+  padding: 13px 30px;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  font-weight: 700;
+  border-radius: 0;
+  border: none;
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+
+#banner button:hover {
+  background-color: #1d1d1d;
+}
+
+#clothes {
+  padding: 100px 0;
+  background: linear-gradient(to bottom, #ffffff 0%, #f8f9fa 100%);
+}
+
+#shoes {
+  padding: 100px 0;
+  background: linear-gradient(to bottom, #f8f9fa 0%, #ffffff 100%);
+}
+
+/* Footer Section Styles */
+
+footer {
+  background-color: #1d1d1d;
+  color: #929292;
+  padding: 50px 0;
+}
+
+footer h2.footer-logo {
+  color: #fff;
+  font-weight: 700;
+  font-size: 24px;
+}
+
+footer h5 {
+  color: #fff;
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+
+footer h6 {
+  color: #fff;
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+footer p {
+  color: #929292;
+  font-size: 0.9rem;
+}
+
+footer li a {
+  text-decoration: none;
+  font-size: 0.8rem;
+  color: #929292;
+  display: block;
+  padding: 5px 0;
+  transition: 0.3s ease;
+}
+
+footer li a:hover {
+  color: #fff;
+}
+
+footer .logo-circle {
+  width: 40px;
+  height: 40px;
+  background-color: #fb774b;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+footer .logo-circle i {
+  color: #fff;
+  font-size: 18px;
+}
+
+footer .row img {
+  cursor: pointer;
+  opacity: 0.8;
+  transition: 0.3s ease;
+}
+
+footer .row img:hover {
+  opacity: 1;
+}
+
+footer .copyright {
+  background-color: #1d1d1d;
+  padding: 40px 0;
+  border-top: 1px solid #333;
+}
+
+footer .copyright i {
+  width: 38px;
+  height: 38px;
+  background-color: #fff;
+  color: #1d1d1d;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  margin: 0 5px;
+  transition: 0.3s ease;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+footer .copyright i:hover {
+  background-color: #fb774b;
+  color: #fff;
 }
